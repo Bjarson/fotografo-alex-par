@@ -1,0 +1,41 @@
+{
+  "paquetes": [
+    {
+      "nombre": "Paquete Básico",
+      "precio": "$150",
+      "destacado": false,
+      "textoBoton": "Reservar ahora",
+      "incluye": [
+        "30 minutos de sesión",
+        "5 fotos editadas",
+        "Entrega digital",
+        "Ideal para retratos rápidos"
+      ]
+    },
+    {
+      "nombre": "Paquete Profesional",
+      "precio": "$280",
+      "destacado": true,
+      "textoBoton": "Reservar ahora",
+      "incluye": [
+        "1 hora de sesión",
+        "15 fotos editadas",
+        "Asesoría de poses",
+        "Entrega digital en alta calidad"
+      ]
+    },
+    {
+      "nombre": "Paquete Premium",
+      "precio": "$520",
+      "destacado": false,
+      "textoBoton": "Reservar ahora",
+      "incluye": [
+        "2 horas de sesión",
+        "30 fotos editadas",
+        "Varias ubicaciones",
+        "Galería privada online",
+        "Atención personalizada"
+      ]
+    }
+  ]
+}

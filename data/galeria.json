@@ -1,0 +1,60 @@
+{
+  "fotos": [
+    {
+      "titulo": "Retratos",
+      "categoria": "retratos",
+      "tamano": "tall",
+      "alt": "Retrato profesional masculino",
+      "imagen": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "titulo": "Eventos",
+      "categoria": "eventos",
+      "tamano": "normal",
+      "alt": "Evento elegante con invitados",
+      "imagen": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "titulo": "Parejas",
+      "categoria": "parejas",
+      "tamano": "wide",
+      "alt": "Pareja durante sesión fotográfica",
+      "imagen": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "titulo": "Urbano",
+      "categoria": "urbano",
+      "tamano": "normal",
+      "alt": "Retrato urbano",
+      "imagen": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "titulo": "Lifestyle",
+      "categoria": "lifestyle",
+      "tamano": "normal",
+      "alt": "Fotografía lifestyle",
+      "imagen": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "titulo": "Comercial",
+      "categoria": "comercial",
+      "tamano": "tall",
+      "alt": "Fotografía comercial para negocios",
+      "imagen": "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "titulo": "Redes sociales",
+      "categoria": "redes",
+      "tamano": "normal",
+      "alt": "Contenido visual para redes sociales",
+      "imagen": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "titulo": "Retratos",
+      "categoria": "retratos",
+      "tamano": "wide",
+      "alt": "Retrato editorial femenino",
+      "imagen": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80"
+    }
+  ]
+}

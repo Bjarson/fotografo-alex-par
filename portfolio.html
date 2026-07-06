@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.unsplash.com data:; connect-src 'self' https://api.web3forms.com; form-action 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests" />
+    <meta name="description" content="Portafolio de Fotógrafo Alex Par: retratos, eventos, parejas, urbano, lifestyle, comercial y contenido para redes sociales." />
+    <meta property="og:title" content="Portafolio | Fotógrafo Alex Par" />
+    <meta property="og:description" content="Portafolio de fotografía profesional: retratos, eventos, parejas, urbano, lifestyle y más." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/logo-og.jpg" />
+    <meta name="theme-color" content="#101010" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <title>Portafolio | Fotógrafo Alex Par</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="portafolio">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navegación principal">
+        <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="" width="92" height="44" /><span>Fotógrafo Alex Par</span></a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button>
+        <div class="nav-menu" data-nav-menu>
+          <a href="index.html" data-route="inicio">Inicio</a><a href="portfolio.html" data-route="portafolio">Portafolio</a><a href="reservas.html" data-route="reservas">Reservas</a><a href="servicios.html" data-route="servicios">Servicios</a><a href="precios.html" data-route="precios">Precios</a><a href="sobre-mi.html" data-route="sobre">Sobre mí</a><a href="contacto.html" data-route="contacto">Contacto</a>
+        </div>
+      </nav>
+    </header>
+    <main id="contenido">
+      <section class="page-hero compact">
+        <div class="container reveal">
+          <p class="eyebrow">Portafolio profesional</p>
+          <h1>Imágenes para inspirar tu próxima sesión</h1>
+          <p>Galería organizada por categorías. Haz clic en una fotografía para verla ampliada.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="filter-bar reveal" aria-label="Filtros de portafolio">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Todo</button>
+            <button class="filter-btn" type="button" data-filter="retratos" aria-pressed="false">Retratos</button>
+            <button class="filter-btn" type="button" data-filter="eventos" aria-pressed="false">Eventos</button>
+            <button class="filter-btn" type="button" data-filter="parejas" aria-pressed="false">Parejas</button>
+            <button class="filter-btn" type="button" data-filter="urbano" aria-pressed="false">Urbano</button>
+            <button class="filter-btn" type="button" data-filter="lifestyle" aria-pressed="false">Lifestyle</button>
+            <button class="filter-btn" type="button" data-filter="comercial" aria-pressed="false">Comercial</button>
+            <button class="filter-btn" type="button" data-filter="redes" aria-pressed="false">Redes sociales</button>
+          </div>
+          <div class="portfolio-grid" data-gallery>
+            <button class="portfolio-item tall reveal" data-category="retratos" data-full="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1400&q=85" aria-label="Ver retrato profesional"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80" alt="Retrato profesional masculino" loading="lazy" /><span>Retratos</span></button>
+            <button class="portfolio-item reveal" data-category="eventos" data-full="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85" aria-label="Ver fotografía de evento"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Evento elegante con invitados" loading="lazy" /><span>Eventos</span></button>
+            <button class="portfolio-item wide reveal" data-category="parejas" data-full="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1400&q=85" aria-label="Ver sesión de pareja"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80" alt="Pareja durante sesión fotográfica" loading="lazy" /><span>Parejas</span></button>
+            <button class="portfolio-item reveal" data-category="urbano" data-full="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1400&q=85" aria-label="Ver retrato urbano"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80" alt="Retrato urbano" loading="lazy" /><span>Urbano</span></button>
+            <button class="portfolio-item reveal" data-category="lifestyle" data-full="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=85" aria-label="Ver fotografía lifestyle"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80" alt="Fotografía lifestyle" loading="lazy" /><span>Lifestyle</span></button>
+            <button class="portfolio-item tall reveal" data-category="comercial" data-full="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=1400&q=85" aria-label="Ver fotografía comercial"><img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=800&q=80" alt="Fotografía comercial para negocios" loading="lazy" /><span>Comercial</span></button>
+            <button class="portfolio-item reveal" data-category="redes" data-full="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1400&q=85" aria-label="Ver contenido para redes"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Contenido visual para redes sociales" loading="lazy" /><span>Redes sociales</span></button>
+            <button class="portfolio-item wide reveal" data-category="retratos" data-full="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1400&q=85" aria-label="Ver retrato editorial"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80" alt="Retrato editorial femenino" loading="lazy" /><span>Retratos</span></button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="Vista ampliada de la fotografía">
+      <button class="lightbox-nav prev" type="button" aria-label="Foto anterior" data-lightbox-prev>‹</button>
+      <img src="" alt="" data-lightbox-img />
+      <p class="lightbox-caption" data-lightbox-caption></p>
+      <button class="lightbox-nav next" type="button" aria-label="Foto siguiente" data-lightbox-next>›</button>
+      <button class="lightbox-close" type="button" aria-label="Cerrar vista ampliada" data-lightbox-close>×</button>
+    </div>
+    <footer class="footer"><div class="container footer-grid"><div><strong>Fotógrafo Alex Par</strong><p>Portafolio profesional y reservas.</p></div><a href="servicios.html">Servicios</a><a href="precios.html">Precios</a><a href="contacto.html">Contacto</a></div><div class="footer-bottom"><div class="container"><span>© <span data-year>2026</span> Fotógrafo Alex Par. Todos los derechos reservados.</span><span>Retratos · Eventos · Parejas · Redes sociales</span></div></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

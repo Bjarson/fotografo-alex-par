@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sustituye fotografoalexpar.com por el dominio real al publicar -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://fotografoalexpar.com/</loc></url>
+  <url><loc>https://fotografoalexpar.com/portfolio.html</loc></url>
+  <url><loc>https://fotografoalexpar.com/reservas.html</loc></url>
+  <url><loc>https://fotografoalexpar.com/servicios.html</loc></url>
+  <url><loc>https://fotografoalexpar.com/precios.html</loc></url>
+  <url><loc>https://fotografoalexpar.com/sobre-mi.html</loc></url>
+  <url><loc>https://fotografoalexpar.com/contacto.html</loc></url>
+</urlset>

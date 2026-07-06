@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sips -g pixelWidth -g pixelHeight -g hasAlpha assets/alex-par-logo.png)",
+      "Bash(sips -Z 640 assets/alex-par-logo.png --out assets/logo.png)",
+      "Bash(sips -Z 128 assets/alex-par-logo.png --out assets/favicon.png)",
+      "Bash(sips -Z 640 -s format jpeg -s formatOptions 78 assets/alex-par-logo.png --out assets/logo.jpg)",
+      "Bash(sips -Z 1200 -s format jpeg -s formatOptions 80 assets/alex-par-logo.png --out assets/logo-og.jpg)",
+      "Bash(curl -s -o /dev/null -w \"index: %{http_code}\\\\n\" http://localhost:8765/index.html)",
+      "Bash(curl -s -o /dev/null -w \"galeria.json: %{http_code}\\\\n\" http://localhost:8765/data/galeria.json)",
+      "Bash(curl -s -o /dev/null -w \"precios.json: %{http_code}\\\\n\" http://localhost:8765/data/precios.json)",
+      "Bash(curl -s -o /dev/null -w \"logo: %{http_code}\\\\n\" http://localhost:8765/assets/logo.jpg)"
+    ]
+  }
+}

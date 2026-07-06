@@ -1,0 +1,15 @@
+# Cabeceras de seguridad (Netlify / Cloudflare Pages las leen automáticamente)
+# La Content-Security-Policy de las páginas públicas va como <meta> en cada HTML;
+# aquí van las cabeceras que solo funcionan a nivel de servidor.
+
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+
+/admin/*
+  X-Robots-Tag: noindex
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://unpkg.com https://identity.netlify.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src * blob: data:; connect-src 'self' blob: https://api.netlify.com https://identity.netlify.com; frame-src https://identity.netlify.com; base-uri 'self'; object-src 'none'

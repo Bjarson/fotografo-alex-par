@@ -1,0 +1,67 @@
+# Configuración del panel de administración (Decap CMS)
+# El login lo gestiona Netlify Identity + Git Gateway:
+# nunca hay usuarios ni contraseñas guardados en este código.
+
+backend:
+  name: git-gateway
+  branch: main
+
+locale: es
+
+# Las fotos que suba el fotógrafo se guardan aquí
+media_folder: "assets/uploads"
+public_folder: "assets/uploads"
+
+collections:
+  - name: "contenido"
+    label: "Contenido del sitio"
+    files:
+      - name: "precios"
+        label: "💰 Precios y paquetes"
+        file: "data/precios.json"
+        fields:
+          - label: "Paquetes"
+            name: "paquetes"
+            widget: "list"
+            summary: "{{fields.nombre}} — {{fields.precio}}"
+            fields:
+              - { label: "Nombre del paquete", name: "nombre", widget: "string" }
+              - { label: "Precio (ej. $150)", name: "precio", widget: "string" }
+              - { label: "¿Destacado? (se resalta en dorado)", name: "destacado", widget: "boolean", default: false }
+              - { label: "Texto del botón", name: "textoBoton", widget: "string", default: "Reservar ahora" }
+              - label: "Qué incluye (una línea por punto)"
+                name: "incluye"
+                widget: "list"
+                field: { label: "Detalle", name: "detalle", widget: "string" }
+
+      - name: "galeria"
+        label: "📷 Galería / Portafolio"
+        file: "data/galeria.json"
+        fields:
+          - label: "Fotos"
+            name: "fotos"
+            widget: "list"
+            summary: "{{fields.titulo}} ({{fields.categoria}})"
+            fields:
+              - { label: "Título (etiqueta sobre la foto)", name: "titulo", widget: "string" }
+              - label: "Categoría"
+                name: "categoria"
+                widget: "select"
+                options:
+                  - { label: "Retratos", value: "retratos" }
+                  - { label: "Eventos", value: "eventos" }
+                  - { label: "Parejas", value: "parejas" }
+                  - { label: "Urbano", value: "urbano" }
+                  - { label: "Lifestyle", value: "lifestyle" }
+                  - { label: "Comercial", value: "comercial" }
+                  - { label: "Redes sociales", value: "redes" }
+              - label: "Tamaño en la cuadrícula"
+                name: "tamano"
+                widget: "select"
+                default: "normal"
+                options:
+                  - { label: "Normal", value: "normal" }
+                  - { label: "Alto (2 filas)", value: "tall" }
+                  - { label: "Ancho (2 columnas)", value: "wide" }
+              - { label: "Descripción de la imagen (accesibilidad)", name: "alt", widget: "string" }
+              - { label: "Imagen", name: "imagen", widget: "image" }

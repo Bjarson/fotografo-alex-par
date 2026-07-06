@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "sitio",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": ["-c", "cd /private/tmp/claude-501/-Users-gerver-Desktop-carpeta-sin-t-tulo/0c4f60ef-7f15-458e-b7c0-894a27ec9fb3/scratchpad/site && exec /usr/bin/python3 -m http.server 8766"],
+      "port": 8766
+    }
+  ]
+}
