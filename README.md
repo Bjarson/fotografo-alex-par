@@ -72,8 +72,9 @@ El panel usa **Decap CMS + Netlify Identity** (login gestionado por Netlify, sin
 
 ## Seguridad incluida
 
-- **CSP** (Content-Security-Policy) en cada página: solo se permiten scripts propios,
-  imágenes propias/Unsplash y conexiones a Web3Forms. Bloquea XSS e inyecciones externas.
+- **CSP** (Content-Security-Policy) definida en `_headers` para cada página: solo se permiten
+  scripts propios, imágenes propias/Unsplash y conexiones a Web3Forms. Bloquea XSS e
+  inyecciones externas. Se aplica automáticamente al publicar en Netlify/Cloudflare Pages.
 - **HSTS, X-Frame-Options DENY, nosniff, Referrer-Policy, Permissions-Policy** en `_headers`.
 - **Honeypot anti-spam** en ambos formularios.
 - **Sin base de datos ni backend propio**: no hay nada que hackear del lado servidor.
@@ -86,4 +87,4 @@ El panel usa **Decap CMS + Netlify Identity** (login gestionado por Netlify, sin
 - Sustituir las fotos de Unsplash por las fotos reales (desde el propio panel `/admin`)
 - Poner el teléfono/WhatsApp e Instagram reales (buscar `555` en los HTML)
 - Si se añade Google Maps en contacto: cambiar `frame-src 'none'` por
-  `frame-src https://www.google.com` en la meta CSP de `contacto.html`
+  `frame-src https://www.google.com` en la CSP de `/contacto.html` dentro de `_headers`
