@@ -36,4 +36,4 @@
 
 /admin/*
   X-Robots-Tag: noindex
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://unpkg.com https://identity.netlify.com; style-src 'self' 'unsafe-inline' https://unpkg.com; font-src 'self' data: https://unpkg.com; img-src * blob: data:; connect-src 'self' blob: https://api.netlify.com https://identity.netlify.com https://api.github.com https://raw.githubusercontent.com; frame-src https://identity.netlify.com; worker-src 'self' blob:; child-src 'self' blob:; base-uri 'self'; object-src 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://unpkg.com https://identity.netlify.com; style-src 'self' 'unsafe-inline' https://unpkg.com; font-src 'self' data: https://unpkg.com; img-src * blob: data:; connect-src 'self' blob: data: https://unpkg.com https://api.netlify.com https://identity.netlify.com https://api.github.com https://raw.githubusercontent.com; frame-src https://identity.netlify.com; worker-src 'self' blob:; child-src 'self' blob:; base-uri 'self'; object-src 'none'
